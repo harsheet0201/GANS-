@@ -107,4 +107,4 @@ Python · pandas · requests · BeautifulSoup · lat-lon-parser · SQLAlchemy ·
 - **Create the SQL tables before saving data with `to_sql`.** If the table doesn't exist yet, pandas creates its own version without primary and foreign keys, and the tables are no longer linked.
 - **Store coordinates as `DECIMAL`, not `INT`.** With `INT`, Berlin's coordinates were rounded so far that its airport was more than 50 km away and was not found.
 - **Use `.get()` with a default for optional JSON keys.** For example, `rain` only appears in the weather data when it has rained.
-- **Respect API limits.** Waiting between requests (`time.sleep`) avoids rate-limit errors on the free plan.
+
